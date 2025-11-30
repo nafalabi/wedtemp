@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion'
+import mapsImage from '../assets/maps.png'
 
 const MapsPage = () => {
 	return (
@@ -20,7 +21,7 @@ const MapsPage = () => {
 				className="w-full max-w-sm aspect-video bg-gray-800 rounded-2xl border-4 border-[#e2c799] overflow-hidden relative shadow-2xl"
 			>
 				<img
-					src="/src/assets/maps.png"
+					src={mapsImage}
 					alt="Map Location"
 					className="w-full h-full object-cover"
 				/>

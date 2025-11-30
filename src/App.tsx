@@ -8,6 +8,15 @@ import ResepsiPage from './pages/resepsi'
 import MapsPage from './pages/maps'
 import GalleryPage from './pages/gallery'
 
+// Import assets
+import songFile from './assets/song.mp3'
+import ornamentTL from './assets/ornaments/ornament-tl.png'
+import ornamentTR from './assets/ornaments/ornament-tr.png'
+import ornamentBL from './assets/ornaments/ornament-bl.png'
+import ornamentBR from './assets/ornaments/ornament-br.png'
+import frameT from './assets/ornaments/frame-t.png'
+import frameB from './assets/ornaments/frame-b.png'
+
 function App() {
   const [currentPage, setCurrentPage] = useState('intro')
   const [scale, setScale] = useState(1)
@@ -84,7 +93,7 @@ function App() {
     <div className='h-screen w-screen bg-[#091016] flex items-center justify-center overflow-hidden'>
       {/* Audio Element */}
       <audio ref={audioRef} loop>
-        <source src="/src/assets/song.mp3" type="audio/mpeg" />
+        <source src={songFile} type="audio/mpeg" />
       </audio>
 
       <div
@@ -93,7 +102,7 @@ function App() {
       >
         {/* Background Ornaments (Visible on all pages) */}
         <motion.img
-          src="src/assets/ornaments/ornament-tl.png"
+          src={ornamentTL}
           alt="Top Left Ornament"
           className="absolute top-0 left-0"
           initial={{ opacity: 0, x: -50, y: -50 }}
@@ -102,7 +111,7 @@ function App() {
         />
 
         <motion.img
-          src="src/assets/ornaments/ornament-tr.png"
+          src={ornamentTR}
           alt="Top Right Ornament"
           className="absolute top-0 right-0"
           initial={{ opacity: 0, x: 50, y: -50 }}
@@ -111,7 +120,7 @@ function App() {
         />
 
         <motion.img
-          src="src/assets/ornaments/ornament-bl.png"
+          src={ornamentBL}
           alt="Bottom Left Ornament"
           className="absolute bottom-0 left-0"
           initial={{ opacity: 0, x: -50, y: 50 }}
@@ -120,7 +129,7 @@ function App() {
         />
 
         <motion.img
-          src="src/assets/ornaments/ornament-br.png"
+          src={ornamentBR}
           alt="Bottom Right Ornament"
           className="absolute bottom-0 right-0"
           initial={{ opacity: 0, x: 50, y: 50 }}
@@ -128,7 +137,7 @@ function App() {
           transition={{ duration: 1, ease: "easeOut" }}
         />
         <motion.img
-          src="src/assets/ornaments/frame-t.png"
+          src={frameT}
           alt="Frame"
           className="absolute top-0 left-0"
           initial={{ opacity: 0, x: 0, y: -50 }}
@@ -136,7 +145,7 @@ function App() {
           transition={{ duration: 1, ease: "easeOut" }}
         />
         <motion.img
-          src="src/assets/ornaments/frame-b.png"
+          src={frameB}
           alt="Frame"
           className="absolute bottom-0 left-0"
           initial={{ opacity: 0, x: 0, y: 50 }}
