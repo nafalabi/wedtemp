@@ -27,7 +27,7 @@ const GalleryPage = () => {
 						<img src="https://images.unsplash.com/photo-1519741497674-611481863552?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Wedding 1" className="object-cover w-full h-full transform group-hover:scale-110 transition-transform duration-500" />
 					</div>
 					<div className="bg-gray-700 rounded-lg h-64 w-full overflow-hidden relative group">
-						<img src="https://images.unsplash.com/photo-1511285560982-1356c11d4606?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Wedding 2" className="object-cover w-full h-full transform group-hover:scale-110 transition-transform duration-500" />
+						<img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Wedding 2" className="object-cover w-full h-full transform group-hover:scale-110 transition-transform duration-500" />
 					</div>
 					<div className="bg-gray-700 rounded-lg h-40 w-full overflow-hidden relative group">
 						<img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Wedding 3" className="object-cover w-full h-full transform group-hover:scale-110 transition-transform duration-500" />
@@ -42,10 +42,10 @@ const GalleryPage = () => {
 				>
 					{/* Column 2 */}
 					<div className="bg-gray-700 rounded-lg h-56 w-full overflow-hidden relative group">
-						<img src="https://images.unsplash.com/photo-1520854221256-17451cc330e7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Wedding 4" className="object-cover w-full h-full transform group-hover:scale-110 transition-transform duration-500" />
+						<img src="https://images.unsplash.com/photo-1529636798458-92182e662485?q=80&w=1169&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Wedding 4" className="object-cover w-full h-full transform group-hover:scale-110 transition-transform duration-500" />
 					</div>
 					<div className="bg-gray-700 rounded-lg h-48 w-full overflow-hidden relative group">
-						<img src="https://images.unsplash.com/photo-1522673607200-1645062cd958?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Wedding 5" className="object-cover w-full h-full transform group-hover:scale-110 transition-transform duration-500" />
+						<img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Wedding 5" className="object-cover w-full h-full transform group-hover:scale-110 transition-transform duration-500" />
 					</div>
 					<div className="bg-gray-700 rounded-lg h-52 w-full overflow-hidden relative group">
 						<img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Wedding 6" className="object-cover w-full h-full transform group-hover:scale-110 transition-transform duration-500" />
