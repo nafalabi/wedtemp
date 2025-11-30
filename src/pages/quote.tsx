@@ -1,6 +1,14 @@
 import { motion } from 'framer-motion'
 
-const QuotePage = () => {
+interface QuotePageProps {
+	groomName: string;
+	brideName: string;
+}
+
+const QuotePage = ({ groomName, brideName }: QuotePageProps) => {
+	// Generate monogram from first letters
+	const monogram = `${groomName.charAt(0).toUpperCase()}${brideName.charAt(0).toUpperCase()}`
+
 	return (
 		<div className="flex flex-col items-center justify-center h-full text-center space-y-8 z-10 relative">
 
@@ -12,7 +20,7 @@ const QuotePage = () => {
 				className="relative"
 			>
 				<div className="border border-[#e2c799] rounded-t-full rounded-b-full px-8 py-12 flex items-center justify-center">
-					<span className="font-serif text-6xl italic text-[#e2c799]">RF</span>
+					<span className="font-serif text-6xl italic text-[#e2c799]">{monogram}</span>
 				</div>
 			</motion.div>
 

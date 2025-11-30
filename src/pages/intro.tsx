@@ -2,9 +2,11 @@ import { motion } from 'framer-motion'
 
 interface IntroPageProps {
 	onOpen: () => void;
+	groomName: string;
+	brideName: string;
 }
 
-const IntroPage = ({ onOpen }: IntroPageProps) => {
+const IntroPage = ({ onOpen, groomName, brideName }: IntroPageProps) => {
 	return (
 		<div className="flex flex-col items-center justify-center h-full text-center text-white space-y-6 z-10 relative">
 			<motion.p
@@ -22,9 +24,9 @@ const IntroPage = ({ onOpen }: IntroPageProps) => {
 				transition={{ delay: 0.4, duration: 0.8 }}
 				className="flex flex-col items-center space-y-4 py-4"
 			>
-				<h1 className="text-6xl font-serif italic text-[#e2c799]">Groom Name</h1>
+				<h1 className="text-6xl font-serif italic text-[#e2c799]">{groomName}</h1>
 				<span className="text-3xl font-serif italic text-[#e2c799]">&</span>
-				<h1 className="text-6xl font-serif italic text-[#e2c799]">Bride Name</h1>
+				<h1 className="text-6xl font-serif italic text-[#e2c799]">{brideName}</h1>
 			</motion.div>
 
 			<motion.div

@@ -11,6 +11,18 @@ import GalleryPage from './pages/gallery'
 function App() {
   const [currentPage, setCurrentPage] = useState('intro')
   const [scale, setScale] = useState(1)
+  const [groomName, setGroomName] = useState('Groom Name')
+  const [brideName, setBrideName] = useState('Bride Name')
+
+  // Extract query string parameters
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search)
+    const groomParam = params.get('groomname')
+    const brideParam = params.get('bridename')
+
+    if (groomParam) setGroomName(groomParam)
+    if (brideParam) setBrideName(brideParam)
+  }, [])
 
   useEffect(() => {
     const handleResize = () => {
@@ -102,9 +114,9 @@ function App() {
             className='text-white absolute top-[270px] left-[100px] right-[100px] bottom-[270px]'
             style={{ transform: `scale(${1.5})`, transformOrigin: 'center' }}
           >
-            {currentPage === 'intro' && <IntroPage onOpen={handleOpenInvitation} />}
-            {currentPage === 'quote' && <QuotePage />}
-            {currentPage === 'mempelai' && <MempelaiPage />}
+            {currentPage === 'intro' && <IntroPage onOpen={handleOpenInvitation} groomName={groomName} brideName={brideName} />}
+            {currentPage === 'quote' && <QuotePage groomName={groomName} brideName={brideName} />}
+            {currentPage === 'mempelai' && <MempelaiPage groomName={groomName} brideName={brideName} />}
             {currentPage === 'akad' && <AkadPage />}
             {currentPage === 'resepsi' && <ResepsiPage />}
             {currentPage === 'maps' && <MapsPage />}
