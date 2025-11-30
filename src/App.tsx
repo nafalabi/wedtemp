@@ -98,7 +98,10 @@ function App() {
 
         {/* Content Area */}
         <div className='absolute top-0 left-0 w-full h-full'>
-          <div className='text-white absolute top-[270px] left-[100px] right-[100px] bottom-[270px]'>
+          <div
+            className='text-white absolute top-[270px] left-[100px] right-[100px] bottom-[270px]'
+            style={{ transform: `scale(${1.5})`, transformOrigin: 'center' }}
+          >
             {currentPage === 'intro' && <IntroPage onOpen={handleOpenInvitation} />}
             {currentPage === 'quote' && <QuotePage />}
             {currentPage === 'mempelai' && <MempelaiPage />}
@@ -111,7 +114,9 @@ function App() {
 
         {/* Navigation Bar (Hidden on Intro) */}
         {currentPage !== 'intro' && (
-          <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 bg-[#8B7355] text-white px-6 py-3 rounded-full flex items-center space-x-8 shadow-lg z-50 overflow-x-auto max-w-[90%] no-scrollbar">
+          <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 bg-[#8B7355] text-white px-6 py-3 rounded-full flex items-center space-x-8 shadow-lg z-50 overflow-x-auto max-w-[90%] no-scrollbar"
+            style={{ transform: `scale(${1.5})`, transformOrigin: 'center' }}
+          >
             {/* Opening */}
             <div
               className={`flex flex-col items-center cursor-pointer min-w-[60px] ${currentPage === 'quote' ? 'text-white font-bold' : 'opacity-70 hover:opacity-100'}`}
@@ -184,7 +189,9 @@ function App() {
 
         {/* Floating Action Buttons */}
         {currentPage !== 'intro' && (
-          <div className="absolute bottom-32 right-8 flex flex-col space-y-4 z-50">
+          <div className="absolute bottom-32 right-8 flex flex-col space-y-4 z-50"
+            style={{ transform: `scale(${1.5})`, transformOrigin: 'center' }}
+          >
             <button className="bg-[#8B7355] text-white p-3 rounded-full shadow-lg hover:bg-[#6d5a43] transition-colors">
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-6 h-6">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z" />

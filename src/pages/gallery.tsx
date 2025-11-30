@@ -2,7 +2,9 @@ import { motion } from 'framer-motion'
 
 const GalleryPage = () => {
 	return (
-		<div className="flex flex-col items-center h-full z-10 relative px-6 pt-20 pb-32 overflow-y-auto no-scrollbar w-full">
+		<div className="flex flex-col items-center h-full z-10 relative px-6 pt-20 pb-32 overflow-y-auto no-scrollbar w-full"
+			style={{ transform: `scale(${0.75})`, transformOrigin: 'center' }}
+		>
 
 			<motion.h1
 				initial={{ opacity: 0, y: -20 }}
