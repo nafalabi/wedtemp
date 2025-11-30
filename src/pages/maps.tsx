@@ -19,10 +19,11 @@ const MapsPage = () => {
 				transition={{ delay: 0.3, duration: 0.8 }}
 				className="w-full max-w-sm aspect-video bg-gray-800 rounded-2xl border-4 border-[#e2c799] overflow-hidden relative shadow-2xl"
 			>
-				{/* Placeholder for Map - In a real app, this would be a Google Maps iframe or image */}
-				<div className="absolute inset-0 flex items-center justify-center bg-[#1a2632]">
-					<span className="text-gray-500 text-sm">Map Preview Placeholder</span>
-				</div>
+				<img
+					src="/src/assets/maps.png"
+					alt="Map Location"
+					className="w-full h-full object-cover"
+				/>
 			</motion.div>
 
 			<motion.div
